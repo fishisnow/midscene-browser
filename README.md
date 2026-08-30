@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <img alt="Midscene Browser"  width="260" src="public/icons/icon.png">
 </p>
@@ -40,7 +42,7 @@
 
 1. 克隆仓库
 2. 安装依赖：`npm install`
-3. 构建扩展：`npm run build`
+3. 构建扩展：`npm run build`（构建后会在 `extension_output` 目录生成扩展压缩包）
 4. 打开 Chrome 浏览器，导航至 `chrome://extensions/`
 5. 在右上角启用"开发者模式"
 6. 点击"加载已解压的扩展程序"并选择 `dist` 目录
